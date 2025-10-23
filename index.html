@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Your Company Profile - Providing top-notch laboratory solutions and services." />
+    <meta name="keywords" content="laboratory, solutions, services, biotech, research" />
+    <meta name="author" content="Your Company Name" />
+    <title>Your Company Profile</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- aos -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        /* Apply Inter font family */
+          body {
+            font-family: 'Inter', sans-serif;
+          }
+          /* Custom Swiper Styles for a better look */
+          .swiper-pagination-bullet {
+            background: rgba(255, 255, 255, 0.7);
+            width: 10px;
+            height: 10px;
+            opacity: 1;
+            transition: background 0.3s ease;
+          }
+          .swiper-pagination-bullet-active {
+            background: #3b82f6; /* Tailwind blue-500 */
+            width: 14px;
+            height: 14px;
+          }
+          /* Custom icon sizing to match previous SVG height/width */
+          .fa-icon-size {
+            font-size: 2.5rem; /* Equivalent to h-10 w-10 (40px) */
+          }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+    <header class="sticky top-0 z-50 shadow-lg">
+        <!-- Top bar -->
+        <div class="bg-gray-100 text-gray-700 text-xs font-medium">
+            <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <a href="#" class="flex items-center gap-2 hover:text-blue-600">
+                        <img src="images/flag-sg.png" alt="Singapore Flag" class="h-4 w-6 rounded-sm object-cover" /> SINGAPORE
+                    </a>
+                    <a href="#" class="flex items-center gap-2 hover:text-blue-600">
+                        <img src="images/flag-ch.png" alt="China Flag" class="h-4 w-6 rounded-sm object-cover" /> CHINA
+                    </a>
+                    <a href="#" class="flex items-center gap-2 hover:text-blue-600">
+                        <img src="images/flag-my.png" alt="Malaysia Flag" class="h-4 w-6 rounded-sm object-cover" /> MALAYSIA
+                    </a>
+                    <a href="#" class="flex items-center gap-2 hover:text-blue-600">
+                        <img src="images/flag-indo.png" alt="Indonesia Flag" class="h-4 w-6 rounded-sm object-cover" /> INDONESIA
+                    </a>
+                    <a href="#" class="flex items-center gap-2 hover:text-blue-600">
+                        <img src="images/flag-myn.png" alt="Vietnam Flag" class="h-4 w-6 rounded-sm object-cover" /> MYANMAR
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <a href="#" class="hover:text-blue-600">
+                        <i class="fa-solid fa-user-plus"></i> REGISTRATION
+                    </a>
+                    <a href="#" class="hover:text-blue-600">
+                        <i class="fa-solid fa-right-to-bracket"></i> LOG IN
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main header -->
+        <div class="bg-gradient-to-r from-blue-700 to-indigo-800 text-white">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-8">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuWtkhnFds_CjkqlAsijpU_ZHjwBK4RLt2zA&s" alt="Company Logo" class="h-10 w-10 rounded-full object-cover transition-all duration-300 ease-in-out group-hover:scale-110" />
+                    <span class="text-white font-bold text-2xl tracking-tight transition-colors duration-300 group-hover:text-cyan-200 hidden lg:block">
+              Your Lab Solutions
+            </span>
+                </a>
+
+                <!-- Search -->
+                <div class="flex-1 max-w-xl hidden md:block">
+                    <div class="relative">
+                        <input type="search" placeholder="Search for Products..." class="w-full py-2.5 px-4 rounded-md text-gray-900 placeholder-gray-500 text-sm leading-6 focus:outline-none focus:ring-2 focus:ring-cyan-300" />
+                        <button class="absolute right-0 top-0 h-full px-3 bg-yellow-400 rounded-r-md text-blue-900 hover:bg-yellow-300 transition-colors">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden md:flex flex-shrink-0">
+                    <ul class="flex gap-4 text-blue-100 font-semibold items-center">
+                        <!-- Products Dropdown -->
+                        <li class="relative group">
+                            <button class="px-3 py-2 rounded-md hover:text-white hover:bg-blue-600/50 flex items-center gap-1">
+                                <i class="fa-solid fa-flask"></i> Products
+                                <i class="fa-solid fa-chevron-down text-xs"></i>
+                            </button>
+                            <ul class="absolute left-0 mt-1 hidden group-hover:block bg-white text-gray-800 rounded-md shadow-lg overflow-hidden">
+                                <li>
+                                    <a href="#" class="block px-4 py-2 hover:bg-gray-100 transition-all">Analytical Instruments</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-4 py-2 hover:bg-gray-100 transition-all"
+                      >General Laboratory</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-4 py-2 hover:bg-gray-100 transition-all"
+                      >Life Sciences</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li>
+                <a
+                  href="#brands"
+                  class="px-3 py-2 rounded-md hover:text-white hover:bg-blue-600/50"
+                >
+                  <i class="fa-solid fa-tags"></i> Brands
+                </a>
+                                </li>
+
+                                <!-- Services Dropdown -->
+                                <li class="relative group">
+                                    <button class="px-3 py-2 rounded-md hover:text-white hover:bg-blue-600/50 flex items-center gap-1">
+                                        <i class="fa-solid fa-gear"></i> Services
+                                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                                    </button>
+                                    <ul class="absolute left-0 mt-1 hidden group-hover:block bg-white text-gray-800 rounded-md shadow-lg overflow-hidden">
+                                        <li>
+                                            <a href="#" class="block px-4 py-2 hover:bg-gray-100 transition-all">Calibration</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-4 py-2 hover:bg-gray-100 transition-all"
+                      >Maintenance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-4 py-2 hover:bg-gray-100 transition-all"
+                      >Consultation</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li>
+                <a
+                  href="#contact"
+                  class="px-3 py-2 rounded-md hover:text-white hover:bg-blue-600/50"
+                >
+                  <i class="fa-solid fa-envelope"></i> Contact Us
+                </a>
+                                        </li>
+                                    </ul>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" aria-label="Open mobile menu" class="text-blue-100 hover:text-white transition-colors p-2 rounded-md">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Network Info -->
+        <div class="bg-white border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap gap-x-6 gap-y-1 text-sm text-gray-700">
+                <span class="font-semibold text-gray-500">OUR NETWORK:</span>
+                <a href="tel:+6568972772" class="font-medium hover:text-blue-600">
+                    <i class="fa-solid fa-phone"></i> +65 6897 2772
+                </a>
+                <a href="tel:+6562708884" class="font-medium hover:text-blue-600">
+                    <i class="fa-solid fa-phone"></i> +65 6270 8884
+                </a>
+                <a href="mailto:enquiry@yourlab.com" class="font-medium hover:text-blue-600">
+                    <i class="fa-solid fa-envelope"></i> enquiry@yourlab.com
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <nav class="bg-indigo-800 shadow-inner py-2">
+                <ul class="flex flex-col">
+                    <li>
+                        <a href="#products" class="block text-blue-100 hover:text-white hover:bg-indigo-700/50 px-6 py-3">
+                            <i class="fa-solid fa-flask"></i> Products
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#brands" class="block text-blue-100 hover:text-white hover:bg-indigo-700/50 px-6 py-3">
+                            <i class="fa-solid fa-tags"></i> Brands
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#services" class="block text-blue-100 hover:text-white hover:bg-indigo-700/50 px-6 py-3">
+                            <i class="fa-solid fa-gear"></i> Services
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="block text-blue-100 hover:text-white hover:bg-indigo-700/50 px-6 py-3">
+                            <i class="fa-solid fa-envelope"></i> Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="relative">
+        <div class="swiper h-[450px] lg:h-[550px]">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide relative">
+                    <img src="images/banner1a.jpg" alt="Lab equipment on a bench" class="w-full h-full object-cover" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-8 md:p-16">
+                        <h1 class="text-4xl md:text-6xl text-white font-extrabold mb-4 animate-fadeInDown">
+                Empowering Science & Innovation
+              </h1>
+                        <p class="text-gray-200 text-lg md:text-xl max-w-2xl">
+                            Your trusted partner in high-precision laboratory and research solutions.
+                        </p>
+                        <button class="mt-6 w-fit px-8 py-3 bg-blue-500 text-white font-bold rounded-full shadow-lg hover:bg-blue-600 transition duration-300 transform hover:scale-105">
+                            Explore Products
+                        </button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative">
+                    <img src="images/banner2a.jpg" alt="Microscope in a lab" class="w-full h-full object-cover" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-8 md:p-16">
+                        <h1 class="text-4xl md:text-6xl text-white font-extrabold mb-4 animate-fadeInDown">
+                Cutting-Edge Analytical Tools
+              </h1>
+                        <p class="text-gray-200 text-lg md:text-xl max-w-2xl">
+                            Precision instruments engineered for reliable, repeatable results.
+                        </p>
+                        <button class="mt-6 w-fit px-8 py-3 bg-indigo-500 text-white font-bold rounded-full shadow-lg hover:bg-indigo-600 transition duration-300 transform hover:scale-105">
+                            View Analytics
+                        </button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative">
+                    <img src="images/banner3a.jpg" alt="Test tubes in rack" class="w-full h-full object-cover" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-8 md:p-16">
+                        <h1 class="text-4xl md:text-6xl text-white font-extrabold mb-4 animate-fadeInDown">
+                Quality You Can Trust
+              </h1>
+                        <p class="text-gray-200 text-lg md:text-xl max-w-2xl">
+                            Premium products sourced from world-renowned brands, backed by expert support.
+                        </p>
+                        <button class="mt-6 w-fit px-8 py-3 bg-green-500 text-white font-bold rounded-full shadow-lg hover:bg-green-600 transition duration-300 transform hover:scale-105">
+                            Get a Quote
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section id="products" class="max-w-7xl mx-auto px-6 py-16" data-aos="fade-up">
+        <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">
+        Our Core Categories
+      </h2>
+        <div class="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-blue-100 rounded-full mb-4">
+                    <i class="fa-solid fa-flask fa-icon-size text-blue-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">General Laboratory</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-green-100 rounded-full mb-4">
+                    <i class="fa-solid fa-dna fa-icon-size text-green-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">Life Science</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-red-100 rounded-full mb-4">
+                    <i class="fa-solid fa-vial-circle-check fa-icon-size text-red-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">Bio Reagents & Consumables</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-yellow-100 rounded-full mb-4">
+                    <i class="fa-solid fa-chart-line fa-icon-size text-yellow-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">Analytical Science</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-purple-100 rounded-full mb-4">
+                    <i class="fa-solid fa-atom fa-icon-size text-purple-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">
+                    Material Science & Nanotechnology
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-pink-100 rounded-full mb-4">
+                    <i class="fa-solid fa-pills fa-icon-size text-pink-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">Pharmaceuticals</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-cyan-100 rounded-full mb-4">
+                    <i class="fa-solid fa-heart-pulse fa-icon-size text-cyan-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">Medical</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300 flex flex-col items-center text-center w-full cursor-pointer border border-gray-100">
+                <div class="p-3 bg-orange-100 rounded-full mb-4">
+                    <i class="fa-solid fa-shield-halved fa-icon-size text-orange-600"></i>
+                </div>
+                <p class="font-semibold text-gray-700">Safety Equipment</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products-highlight" class="bg-gradient-to-b from-gray-50 to-gray-100 py-16" data-aos="fade-up">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">
+          Featured Products Showcase
+        </h2>
+            <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="group bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 cursor-pointer transform hover:-translate-y-1 border border-gray-200">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/400/250?random=13" alt="Product A image" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110" />
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-gray-500 mb-1">Analytical Instruments</p>
+                        <h3 class="font-bold text-xl text-gray-800 mb-4">
+                High-Speed Centrifuge 🚀
+              </h3>
+                        <p class="text-sm text-gray-600 mb-4">
+                            Essential for sample preparation, offering speeds up to 15,000 RPM.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-blue-600 font-medium hover:text-blue-800 transition-colors">
+                Learn More
+                <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+              </a>
+                    </div>
+                </div>
+                <div class="group bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 cursor-pointer transform hover:-translate-y-1 border border-gray-200">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/400/250?random=14" alt="Product B image" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110" />
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-gray-500 mb-1">Consumables</p>
+                        <h3 class="font-bold text-xl text-gray-800 mb-4">
+                Sterile Pipette Tips 💧
+              </h3>
+                        <p class="text-sm text-gray-600 mb-4">
+                            Precision-molded tips for accurate liquid handling, certified RNAse/DNAse free.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-blue-600 font-medium hover:text-blue-800 transition-colors">
+                Learn More
+                <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+              </a>
+                    </div>
+                </div>
+                <div class="group bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 cursor-pointer transform hover:-translate-y-1 border border-gray-200">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/400/250?random=15" alt="Product C image" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110" />
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-gray-500 mb-1">Life Science</p>
+                        <h3 class="font-bold text-xl text-gray-800 mb-4">
+                PCR Thermal Cycler 🧬
+              </h3>
+                        <p class="text-sm text-gray-600 mb-4">
+                            Reliable temperature control for demanding molecular biology applications.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-blue-600 font-medium hover:text-blue-800 transition-colors">
+                Learn More
+                <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+              </a>
+                    </div>
+                </div>
+                <div class="group bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 cursor-pointer transform hover:-translate-y-1 border border-gray-200">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/400/250?random=16" alt="Product D image" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110" />
+                    </div>
+                    <div class="p-6">
+                        <p class="text-xs text-gray-500 mb-1">General Lab</p>
+                        <h3 class="font-bold text-xl text-gray-800 mb-4">
+                Precision Balance ⚖️
+              </h3>
+                        <p class="text-sm text-gray-600 mb-4">
+                            High-accuracy weighing with external calibration for maximum reliability.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-blue-600 font-medium hover:text-blue-800 transition-colors">
+                Learn More
+                <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+              </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" class="bg-white py-16 border-t border-gray-200" data-aos="fade-up">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">
+          Latest News & Events
+        </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden group border border-gray-200">
+                    <img src="https://picsum.photos/400/200?random=10" alt="BioTech Expo" class="w-full h-48 object-cover group-hover:opacity-80 transition duration-300" />
+                    <div class="p-6">
+                        <span class="text-xs text-blue-600 font-semibold mb-2 block">EVENT</span
+              >
+              <h3 class="font-bold text-xl mb-3 text-gray-900">
+                Upcoming BioTech Expo 2025
+              </h3>
+              <p class="text-sm text-gray-600">
+                We'll be showcasing our newest analytical instruments at the
+                BioTech Expo. Visit our booth B21!
+              </p>
+              <a
+                href="#"
+                class="mt-4 inline-block text-blue-500 hover:text-blue-700 text-sm font-medium"
+                >Details <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+          </div>
+          <div
+            class="bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden group border border-gray-200"
+          >
+            <img
+              src="https://picsum.photos/400/200?random=11"
+              alt="Partnership Handshake"
+              class="w-full h-48 object-cover group-hover:opacity-80 transition duration-300"
+            />
+            <div class="p-6">
+              <span class="text-xs text-green-600 font-semibold mb-2 block"
+                >NEWS</span
+              >
+              <h3 class="font-bold text-xl mb-3 text-gray-900">
+                Strategic Partnership with XYZ Labs
+              </h3>
+              <p class="text-sm text-gray-600">
+                Strengthening our supply chain for the Asia-Pacific region
+                through strategic collaboration.
+              </p>
+              <a
+                href="#"
+                class="mt-4 inline-block text-blue-500 hover:text-blue-700 text-sm font-medium"
+                >Read Article <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+          </div>
+          <div
+            class="bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden group border border-gray-200"
+          >
+            <img
+              src="https://picsum.photos/400/200?random=12"
+              alt="New Product Launch"
+              class="w-full h-48 object-cover group-hover:opacity-80 transition duration-300"
+            />
+            <div class="p-6">
+              <span class="text-xs text-purple-600 font-semibold mb-2 block"
+                >LAUNCH</span
+              >
+              <h3 class="font-bold text-xl mb-3 text-gray-900">
+                Eco-Friendly Reagent Kits Line
+              </h3>
+              <p class="text-sm text-gray-600">
+                Explore our new range of sustainable reagent kits now available
+                for research and production.
+              </p>
+              <a
+                href="#"
+                class="mt-4 inline-block text-blue-500 hover:text-blue-700 text-sm font-medium"
+                >View Kits <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+  id="brands"
+  class="bg-gradient-to-b from-gray-100 to-gray-200 py-24 relative overflow-hidden"
+  data-aos="fade-up"
+>
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2
+      class="text-3xl md:text-4xl font-extrabold mb-16 text-blue-900 tracking-tight"
+    >
+      Our Trusted Brands
+    </h2>
+
+    <div class="absolute inset-0 pointer-events-none overflow-hidden">
+      <div
+        class="absolute -top-20 -left-20 w-80 h-80 bg-blue-300/30 rounded-full blur-3xl animate-pulse"
+      ></div>
+      <div
+        class="absolute top-1/3 left-1/2 w-72 h-72 bg-teal-300/20 rounded-full blur-3xl animate-pulse delay-1000 -translate-x-1/2"
+      ></div>
+      <div
+        class="absolute bottom-0 -right-20 w-96 h-96 bg-purple-300/30 rounded-full blur-3xl animate-pulse delay-2000"
+      ></div>
+    </div>
+
+    <div
+      class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 relative z-10"
+    >
+      <div
+        class="group bg-white/60 backdrop-blur-md rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-blue-500/20 border border-white/30 transition-all duration-500 p-6 flex justify-center items-center hover:-translate-y-2"
+        data-aos="zoom-in"
+      >
+        <img
+          src="https://placehold.co/150x80/2563eb/ffffff/png?text=Brand+A"
+          alt="Brand A"
+          class="h-14 opacity-60 group-hover:opacity-100 transition-all duration-500"
+        />
+      </div>
+
+      <div
+        class="group bg-white/60 backdrop-blur-md rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-blue-500/20 border border-white/30 transition-all duration-500 p-6 flex justify-center items-center hover:-translate-y-2"
+        data-aos="zoom-in"
+        data-aos-delay="100"
+      >
+        <img
+          src="https://placehold.co/150x80/9333ea/ffffff/png?text=Brand+B"
+          alt="Brand B"
+          class="h-14 opacity-60 group-hover:opacity-100 transition-all duration-500"
+        />
+      </div>
+
+      <div
+        class="group bg-white/60 backdrop-blur-md rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-blue-500/20 border border-white/30 transition-all duration-500 p-6 flex justify-center items-center hover:-translate-y-2"
+        data-aos="zoom-in"
+        data-aos-delay="200"
+      >
+        <img
+          src="https://placehold.co/150x80/059669/ffffff/png?text=Brand+C"
+          alt="Brand C"
+          class="h-14 opacity-60 group-hover:opacity-100 transition-all duration-500"
+        />
+      </div>
+
+      <div
+        class="group bg-white/60 backdrop-blur-md rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-blue-500/20 border border-white/30 transition-all duration-500 p-6 flex justify-center items-center hover:-translate-y-2"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      >
+        <img
+          src="https://placehold.co/150x80/f97316/ffffff/png?text=Brand+D"
+          alt="Brand D"
+          class="h-14 opacity-60 group-hover:opacity-100 transition-all duration-500"
+        />
+      </div>
+
+      <div
+        class="group bg-white/60 backdrop-blur-md rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-blue-500/20 border border-white/30 transition-all duration-500 p-6 flex justify-center items-center hover:-translate-y-2"
+        data-aos="zoom-in"
+        data-aos-delay="400"
+      >
+        <img
+          src="https://placehold.co/150x80/16a34a/ffffff/png?text=Brand+E"
+          alt="Brand E"
+          class="h-14 opacity-60 group-hover:opacity-100 transition-all duration-500"
+        />
+      </div>
+    </div>
+
+    <p class="mt-16 text-gray-700 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+      Proudly collaborating with global innovators to deliver cutting-edge
+      laboratory solutions 🌍
+    </p>
+  </div>
+</section>
+
+
+    <section id="contact" class="bg-blue-600 py-16">
+      <div class="max-w-7xl mx-auto px-6 text-center text-white">
+        <h2 class="text-4xl font-extrabold mb-4">
+          Ready to Elevate Your Research?
+        </h2>
+        <p class="text-xl mb-8 opacity-90">
+          Contact our specialists today to find the perfect solution for your
+          laboratory.
+        </p>
+        <a
+          href="#"
+          class="inline-block px-10 py-4 bg-white text-blue-600 font-bold rounded-full text-lg shadow-2xl hover:bg-gray-100 transition duration-300 transform hover:scale-105"
+        >
+          Contact Us Now
+        </a>
+      </div>
+    </section>
+
+    <footer class="bg-blue-800 text-gray-300 py-10">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+        <div>
+          <h4 class="text-white font-bold text-lg mb-4">Your Company</h4>
+          <p class="text-sm">
+            Providing high-quality lab equipment and solutions since 2005.
+            Committed to advancing scientific discovery.
+          </p>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="hover:text-white transition">
+              <i class="fa-brands fa-square-facebook text-2xl"></i>
+            </a>
+            <a href="#" class="hover:text-white transition">
+              <i class="fa-brands fa-twitter text-2xl"></i>
+            </a>
+            <a href="#" class="hover:text-white transition">
+              <i class="fa-brands fa-linkedin text-2xl"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-lg mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-white transition">Home</a></li>
+            <li>
+              <a href="#products" class="hover:text-white transition"
+                >Products</a
+              >
+            </li>
+            <li>
+              <a href="#services" class="hover:text-white transition"
+                >Services</a
+              >
+            </li>
+            <li><a href="#news" class="hover:text-white transition">News</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-lg mb-4">Resources</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+            <li>
+              <a href="#" class="hover:text-white transition"
+                >Terms & Conditions</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-white transition"
+                >Privacy Policy</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-white transition"
+                >Customer Support</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-lg mb-4">Get In Touch</h4>
+          <p class="text-sm">123 Lab Street, Science City, TX 78901</p>
+          <p class="text-sm">Email: info@yourcompany.com</p>
+          <p class="text-sm">Phone: (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="border-t border-blue-700 mt-8 pt-6 text-center text-sm">
+        <p>
+          &copy; 2025 Your Company Name. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 900, // durasi animasi dalam ms
+            once: true, // cuma animasi sekali, ga diulang pas scroll balik
+            offset: 100, // jarak mulai animasi dari bawah viewport
+        });
+
+      const swiper = new Swiper('.swiper', {
+        // Optional parameters
+        direction: 'horizontal',
+        loop: true,
+        effect: 'fade', // efekt fade
+        fadeEffect: {
+          crossFade: true,
+        },
+        speed: 800, // kecepatan transisi
+
+        // konfigurasi autoplay
+        autoplay: {
+          delay: 5500, // 5.5 detik
+          disableOnInteraction: false,
+        },
+
+        // konfigurasi pagination
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+      });
+    </script>
+
+     <script>
+      const menuBtn = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
